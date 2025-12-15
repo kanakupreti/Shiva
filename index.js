@@ -59,7 +59,8 @@ app.use(cors());
 app.use(express.json());
 
 /* routes */
-app.use("/api", chatRoute);
+// app.use("/api", chatRoute);
+app.use("/api", require("./routes/chat"));
 
 app.get("/", (req, res) => {
   res.send("✅ Backend is running");
